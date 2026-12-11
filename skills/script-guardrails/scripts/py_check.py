@@ -16,11 +16,11 @@
 
 已删除的检查项：
   E6「保留字未加反引号」——实测 3 命中全是误报。静态正则分不清 ORDER BY 的关键字
-  和「列名叫 order」；ecomdb.py 的 key 只是 Python 变量。SQL 语义交给数据库报错。
+  和「列名叫 order」；有些 key 只是程序里的字典键，不是 SQL。SQL 语义交给数据库报错。
 
 局限：
   W2 只看文件里有没有写库 SQL 字符串，含 SQL 但由调用方决定是否执行的文件也会被标
-  （如 ecomdb.py）。所以 W2 是线索，不是结论。
+  （比如数据库封装模块）。所以 W2 是线索，不是结论。
 
 用法：
     python py_check.py [路径...] [--top N]
@@ -114,7 +114,7 @@ def main():
     print()
     print("统计：", dict(cnt.most_common()))
     print("E=会导致数据错或返工（阻断），W=建议。只扫 >=15 行的脚本。")
-    print("局限：W2 只看文件里有没有写库 SQL 字符串，含 SQL 但由调用方执行的文件也会被标（如 ecomdb.py）。")
+    print("局限：W2 只看文件里有没有写库 SQL 字符串，含 SQL 但由调用方执行的文件也会被标（如数据库封装模块）。")
     return 1 if sum(cnt.get(k, 0) for k in ("E1", "E2", "E7")) else 0
 
 

@@ -4,9 +4,9 @@
 
 为什么这么写（每条都对应一个真实教训）：
   - sys.exit(main())：让 `echo $?` 是真的，否则 0 也可能失败
-  - ecomdb._cfg()：统一连接配置，别各自读 db_config.json（现有 14 个脚本在重复读）
+  - 统一连接配置：别让每个脚本各自读一份配置，改一次要改十几处
   - --dry-run：只对写库脚本强制，但骨架里留着，省得以后补
-  - 回执行：99/102 个老脚本没有，导致出错无法追溯是哪次跑的
+  - 回执行：没有它，出错时无法追溯是哪一次跑出来的
   - Decimal：金额用 float 比较会误报
 
 用法：python 脚本名.py <参数> [--dry-run]
@@ -76,7 +76,7 @@ def main():
         print("[DRY] 将写入 %d 行，跳过 %d 行" % (len(good), skip_n))
         return 0
 
-    # cfg = {k: v for k, v in ecomdb._cfg().items() if k != "charset"}
+    # cfg = load_db_config()          # 你自己的连接配置读取函数
     # conn = pymysql.connect(charset="utf8mb4", **cfg)
     # with conn.cursor() as cur:
     #     cur.executemany(sql, good)

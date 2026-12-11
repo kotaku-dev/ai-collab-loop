@@ -1,0 +1,4 @@
+场景词	验证器（怎么判过）	自动判命令	判过	不通过怎么办
+文档文件非空	每个 .md 都有内容，不是占位文件	python verify_all.py --check md-nonempty	rc:0	补内容，或删掉占位文件
+发布版无残留标记	正文里没有 TODO / FIXME	python verify_all.py --check no-todo	rc:0	改掉再发布；写不完的挪进任务板
+金额口径是否一致	样例里的含税价与未税成本不能直接相除			这条没配自动命令——它需要懂口径的人看一眼
