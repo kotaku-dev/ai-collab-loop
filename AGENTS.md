@@ -42,8 +42,11 @@ docs/why.md                # 每条判据对应的真实踩坑（脱敏）
 
 ```
 claude-skills, agent-skills, ai-skills, llm-tools, agents-md,
-workflow, methodology, human-in-the-loop, context-management
+workflow, methodology, human-in-the-loop, context-management,
+knowledge-management, agent-workflow, decision-making
 ```
+> 2026-12-11 实际写进 GitHub 的是上面 12 个（补 3 个：knowledge-management / agent-workflow / decision-making）。
+> **这一段和线上不一致就是漂移**——改完两边都要对一遍，别只改这里。
 
 **为什么这么定**
 - 前 12 个字说清**给谁**（长期和 AI 协作的人），不是"给所有人"
