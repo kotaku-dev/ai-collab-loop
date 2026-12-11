@@ -33,6 +33,9 @@ docs/why.md                # 每条判据对应的真实踩坑（脱敏）
 这一段是**检索设计的唯一出处**。改 GitHub 上的 Description 或 Topics 之前，先看这里，别随手改关键词。
 
 **仓库名**：`agent-workflow-discipline`
+> ⚠ **仓库首页的标题是仓库名，不是 README 的第一个 H1**——GitHub 会把 README 的首个 H1 吃掉、
+> 用仓库名顶替。2026-12-11 实测：改了 README 的 H1 想换标题，刷新后首页纹丝不动。
+> **要改首页标题，只能改仓库名**（改名会改 URL，GitHub 自动重定向，原有链接不会断）。
 
 **Description（GitHub 仓库描述，2026-11-16 定）**
 
