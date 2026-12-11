@@ -1,6 +1,6 @@
 # 与 AI 长期协作的一条回路
 
-<sub>`agent-workflow-discipline` · 一间样板间，不是框架</sub>
+<sub>`ai-collab-loop` · 一间样板间，不是框架</sub>
 
 **开局 → 闸门 → 执行 → 复核 → 落库 → 收工。**
 
